@@ -21,11 +21,11 @@
 
   <!-- Stats row -->
   <g transform="translate(28, 100)">
-    <text x="0" y="0" class="value">2.0k</text>
+    <text x="0" y="0" class="value">2.1k</text>
     <text x="0" y="24" class="label">Total Stars</text>
   </g>
   <g transform="translate(145, 100)">
-    <text x="0" y="0" class="value">231.3k</text>
+    <text x="0" y="0" class="value">234.7k</text>
     <text x="0" y="24" class="label">Total Downloads</text>
   </g>
   <g transform="translate(278, 100)">
