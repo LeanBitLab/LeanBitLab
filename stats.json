@@ -29,9 +29,9 @@
   "leantype": {
     "name": "LeanType",
     "owner": "LeanBitLab",
-    "stars": 1243,
-    "downloads": 135276,
-    "downloads_formatted": "135.3k",
+    "stars": 1247,
+    "downloads": 137528,
+    "downloads_formatted": "137.5k",
     "version": "v4.3.9",
     "release_url": "https://github.com/LeanBitLab/LeanType/releases/tag/v4.3.9"
   },
@@ -39,8 +39,8 @@
     "name": "LeanType-CJK-Plugin",
     "owner": "LeanBitLab",
     "stars": 2,
-    "downloads": 1021,
-    "downloads_formatted": "1.0k",
+    "downloads": 1065,
+    "downloads_formatted": "1.1k",
     "version": "v1.0.3",
     "release_url": "https://github.com/LeanBitLab/LeanType-CJK-Plugin/releases/tag/v1.0.3"
   },
@@ -48,7 +48,7 @@
     "name": "LeanType-Gif-Plugin",
     "owner": "LeanBitLab",
     "stars": 29,
-    "downloads": 2354,
+    "downloads": 2399,
     "downloads_formatted": "2.4k",
     "version": "v1.0.8",
     "release_url": "https://github.com/LeanBitLab/LeanType-Gif-Plugin/releases/tag/v1.0.8"
@@ -57,8 +57,8 @@
     "name": "Leantype-Handwriting-Plugin",
     "owner": "LeanBitLab",
     "stars": 23,
-    "downloads": 6582,
-    "downloads_formatted": "6.6k",
+    "downloads": 6658,
+    "downloads_formatted": "6.7k",
     "version": "v1.0.8",
     "release_url": "https://github.com/LeanBitLab/Leantype-Handwriting-Plugin/releases/tag/v1.0.8"
   },
@@ -66,7 +66,7 @@
     "name": "LeanType-Language-Packs",
     "owner": "LeanBitLab",
     "stars": 1,
-    "downloads": 1177,
+    "downloads": 1194,
     "downloads_formatted": "1.2k",
     "version": "4.3.9-d9abb78b",
     "release_url": "https://github.com/LeanBitLab/LeanType-Language-Packs/releases/tag/4.3.9-d9abb78b"
@@ -75,7 +75,7 @@
     "name": "LeanType-OCR-Plugin",
     "owner": "LeanBitLab",
     "stars": 19,
-    "downloads": 5261,
+    "downloads": 5323,
     "downloads_formatted": "5.3k",
     "version": "v1.0.1",
     "release_url": "https://github.com/LeanBitLab/LeanType-OCR-Plugin/releases/tag/v1.0.1"
@@ -83,8 +83,8 @@
   "leantype-offline-ai-plugin": {
     "name": "LeanType-Offline-AI-Plugin",
     "owner": "LeanBitLab",
-    "stars": 23,
-    "downloads": 2620,
+    "stars": 24,
+    "downloads": 2642,
     "downloads_formatted": "2.6k",
     "version": "v1.0.1",
     "release_url": "https://github.com/LeanBitLab/LeanType-Offline-AI-Plugin/releases/tag/v1.0.1"
@@ -102,7 +102,7 @@
     "name": "Leantype-Translation-Plugin",
     "owner": "LeanBitLab",
     "stars": 19,
-    "downloads": 9654,
+    "downloads": 9747,
     "downloads_formatted": "9.7k",
     "version": "v1.0.7",
     "release_url": "https://github.com/LeanBitLab/Leantype-Translation-Plugin/releases/tag/v1.0.7"
@@ -111,8 +111,8 @@
     "name": "LeanType-Voice-Plugin",
     "owner": "LeanBitLab",
     "stars": 42,
-    "downloads": 6413,
-    "downloads_formatted": "6.4k",
+    "downloads": 6468,
+    "downloads_formatted": "6.5k",
     "version": "v1.0.4",
     "release_url": "https://github.com/LeanBitLab/LeanType-Voice-Plugin/releases/tag/v1.0.4"
   },
@@ -120,8 +120,8 @@
     "name": "leantype-whisper-models",
     "owner": "LeanBitLab",
     "stars": 2,
-    "downloads": 1345,
-    "downloads_formatted": "1.3k",
+    "downloads": 1431,
+    "downloads_formatted": "1.4k",
     "version": "v1.0.0",
     "release_url": "https://github.com/LeanBitLab/leantype-whisper-models/releases/tag/v1.0.0"
   },
@@ -129,8 +129,8 @@
     "name": "Lwidget",
     "owner": "LeanBitLab",
     "stars": 76,
-    "downloads": 2729,
-    "downloads_formatted": "2.7k",
+    "downloads": 2760,
+    "downloads_formatted": "2.8k",
     "version": "v3.2",
     "release_url": "https://github.com/LeanBitLab/Lwidget/releases/tag/v3.2"
   },
@@ -138,8 +138,8 @@
     "name": "RdTube",
     "owner": "LeanBitLab",
     "stars": 48,
-    "downloads": 993,
-    "downloads_formatted": "993",
+    "downloads": 996,
+    "downloads_formatted": "996",
     "version": "v1.0.9",
     "release_url": "https://github.com/LeanBitLab/RdTube/releases/tag/v1.0.9"
   },
@@ -147,8 +147,8 @@
     "name": "LtvLauncher",
     "owner": "leanbitlab-org",
     "stars": 496,
-    "downloads": 59242,
-    "downloads_formatted": "59.2k",
+    "downloads": 60119,
+    "downloads_formatted": "60.1k",
     "version": "v2026.11.28",
     "release_url": "https://github.com/leanbitlab-org/LtvLauncher/releases/tag/v2026.11.28"
   },
