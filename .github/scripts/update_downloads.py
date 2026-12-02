@@ -58,7 +58,7 @@ def get_repo_downloads(full_name):
                 page += 1
         except Exception as e:
             print(f"Error fetching downloads for {full_name} (page {page}): {e}")
-            break
+            return 0
     return total
 
 def get_repo_commits(full_name):
@@ -858,6 +858,7 @@ def main():
             "stars": data["stars"],
             "downloads": data["downloads"],
             "downloads_formatted": format_number(data["downloads"]),
+            "commits": data["commits"],
             "version": data["version"],
             "release_url": data["release_url"]
         }

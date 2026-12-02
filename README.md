@@ -289,7 +289,7 @@ Thank you to our amazing sponsors!
 ## 📫 Get In Touch
 
 <p align="center">
-  <a href="https://discord.gg/2U22D3qFe"><img src="./badges/social-discord.svg" alt="Discord"></a>
+  <a href="https://discord.gg/StrXS7PZqm"><img src="./badges/social-discord.svg" alt="Discord"></a>
   &nbsp;
   <a href="https://t.me/LeanBitLab"><img src="./badges/social-telegram.svg" alt="Telegram"></a>
   &nbsp;
