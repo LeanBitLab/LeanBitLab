@@ -29,7 +29,7 @@ const repoScreenshots = {
   },
   'lwidget': {
     baseUrl: 'https://raw.githubusercontent.com/LeanBitLab/Lwidget/main/docs/images/',
-    files: ['1.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png']
+    files: ['1.png', '2.png', '3.png', '4.png', '5.png']
   },
   'adaptive-brightness-linux': {
     baseUrl: 'https://raw.githubusercontent.com/LeanBitLab/adaptive-brightness-linux/master/docs/screenshots/',
