@@ -25,7 +25,7 @@
     "stars": 6,
     "downloads": 0,
     "downloads_formatted": "0",
-    "commits": 330,
+    "commits": 331,
     "version": null,
     "release_url": null
   },
@@ -35,37 +35,37 @@
     "stars": 0,
     "downloads": 0,
     "downloads_formatted": "0",
-    "commits": 331,
+    "commits": 332,
     "version": null,
     "release_url": null
   },
   "leantype": {
     "name": "LeanType",
     "owner": "LeanBitLab",
-    "stars": 1251,
-    "downloads": 141336,
-    "downloads_formatted": "141.3k",
-    "commits": 4766,
-    "version": "v4.4.0",
-    "release_url": "https://github.com/LeanBitLab/LeanType/releases/tag/v4.4.0"
+    "stars": 1256,
+    "downloads": 143227,
+    "downloads_formatted": "143.2k",
+    "commits": 4789,
+    "version": "v4.4.1",
+    "release_url": "https://github.com/LeanBitLab/LeanType/releases/tag/v4.4.1"
   },
   "leantype-cjk-plugin": {
     "name": "LeanType-CJK-Plugin",
     "owner": "LeanBitLab",
     "stars": 2,
-    "downloads": 1160,
+    "downloads": 1206,
     "downloads_formatted": "1.2k",
-    "commits": 17,
-    "version": "v1.0.3",
-    "release_url": "https://github.com/LeanBitLab/LeanType-CJK-Plugin/releases/tag/v1.0.3"
+    "commits": 19,
+    "version": "v1.0.4",
+    "release_url": "https://github.com/LeanBitLab/LeanType-CJK-Plugin/releases/tag/v1.0.4"
   },
   "leantype-gif-plugin": {
     "name": "LeanType-Gif-Plugin",
     "owner": "LeanBitLab",
-    "stars": 32,
-    "downloads": 2502,
-    "downloads_formatted": "2.5k",
-    "commits": 30,
+    "stars": 31,
+    "downloads": 2556,
+    "downloads_formatted": "2.6k",
+    "commits": 31,
     "version": "v1.0.8",
     "release_url": "https://github.com/LeanBitLab/LeanType-Gif-Plugin/releases/tag/v1.0.8"
   },
@@ -73,8 +73,8 @@
     "name": "Leantype-Handwriting-Plugin",
     "owner": "LeanBitLab",
     "stars": 23,
-    "downloads": 6820,
-    "downloads_formatted": "6.8k",
+    "downloads": 6891,
+    "downloads_formatted": "6.9k",
     "commits": 39,
     "version": "v1.0.8",
     "release_url": "https://github.com/LeanBitLab/Leantype-Handwriting-Plugin/releases/tag/v1.0.8"
@@ -82,19 +82,19 @@
   "leantype-language-packs": {
     "name": "LeanType-Language-Packs",
     "owner": "LeanBitLab",
-    "stars": 1,
-    "downloads": 1434,
+    "stars": 2,
+    "downloads": 1440,
     "downloads_formatted": "1.4k",
     "commits": 7,
-    "version": "4.4.1-e450a32e",
-    "release_url": "https://github.com/LeanBitLab/LeanType-Language-Packs/releases/tag/4.4.1-e450a32e"
+    "version": "4.4.1-f3f3e206",
+    "release_url": "https://github.com/LeanBitLab/LeanType-Language-Packs/releases/tag/4.4.1-f3f3e206"
   },
   "leantype-ocr-plugin": {
     "name": "LeanType-OCR-Plugin",
     "owner": "LeanBitLab",
     "stars": 19,
-    "downloads": 5495,
-    "downloads_formatted": "5.5k",
+    "downloads": 5560,
+    "downloads_formatted": "5.6k",
     "commits": 13,
     "version": "v1.0.1",
     "release_url": "https://github.com/LeanBitLab/LeanType-OCR-Plugin/releases/tag/v1.0.1"
@@ -102,8 +102,8 @@
   "leantype-offline-ai-plugin": {
     "name": "LeanType-Offline-AI-Plugin",
     "owner": "LeanBitLab",
-    "stars": 24,
-    "downloads": 2708,
+    "stars": 25,
+    "downloads": 2741,
     "downloads_formatted": "2.7k",
     "commits": 10,
     "version": "v1.0.1",
@@ -122,9 +122,9 @@
   "leantype-translation-plugin": {
     "name": "Leantype-Translation-Plugin",
     "owner": "LeanBitLab",
-    "stars": 19,
-    "downloads": 9974,
-    "downloads_formatted": "10.0k",
+    "stars": 20,
+    "downloads": 10066,
+    "downloads_formatted": "10.1k",
     "commits": 48,
     "version": "v1.0.7",
     "release_url": "https://github.com/LeanBitLab/Leantype-Translation-Plugin/releases/tag/v1.0.7"
@@ -133,18 +133,18 @@
     "name": "LeanType-Voice-Plugin",
     "owner": "LeanBitLab",
     "stars": 43,
-    "downloads": 6706,
-    "downloads_formatted": "6.7k",
-    "commits": 51,
-    "version": "v1.0.5",
-    "release_url": "https://github.com/LeanBitLab/LeanType-Voice-Plugin/releases/tag/v1.0.5"
+    "downloads": 6869,
+    "downloads_formatted": "6.9k",
+    "commits": 54,
+    "version": "v1.0.6",
+    "release_url": "https://github.com/LeanBitLab/LeanType-Voice-Plugin/releases/tag/v1.0.6"
   },
   "leantype-whisper-models": {
     "name": "leantype-whisper-models",
     "owner": "LeanBitLab",
     "stars": 3,
-    "downloads": 1699,
-    "downloads_formatted": "1.7k",
+    "downloads": 1795,
+    "downloads_formatted": "1.8k",
     "commits": 16,
     "version": "v1.0.0",
     "release_url": "https://github.com/LeanBitLab/leantype-whisper-models/releases/tag/v1.0.0"
@@ -153,29 +153,29 @@
     "name": "Lwidget",
     "owner": "LeanBitLab",
     "stars": 78,
-    "downloads": 2816,
+    "downloads": 2843,
     "downloads_formatted": "2.8k",
-    "commits": 464,
+    "commits": 465,
     "version": "v3.2",
     "release_url": "https://github.com/LeanBitLab/Lwidget/releases/tag/v3.2"
   },
   "rdtube": {
     "name": "RdTube",
     "owner": "LeanBitLab",
-    "stars": 48,
-    "downloads": 1013,
+    "stars": 49,
+    "downloads": 1018,
     "downloads_formatted": "1.0k",
-    "commits": 317,
+    "commits": 318,
     "version": "v1.0.9",
     "release_url": "https://github.com/LeanBitLab/RdTube/releases/tag/v1.0.9"
   },
   "ltvlauncher": {
     "name": "LtvLauncher",
     "owner": "leanbitlab-org",
-    "stars": 501,
-    "downloads": 62064,
-    "downloads_formatted": "62.1k",
-    "commits": 897,
+    "stars": 503,
+    "downloads": 62974,
+    "downloads_formatted": "63.0k",
+    "commits": 898,
     "version": "v2026.11.28",
     "release_url": "https://github.com/leanbitlab-org/LtvLauncher/releases/tag/v2026.11.28"
   }

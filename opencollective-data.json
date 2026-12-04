@@ -113,6 +113,13 @@
       "ratio": 0.01
     },
     {
+      "name": "Andrea D",
+      "url": null,
+      "tier": "bronze",
+      "subTier": "Bronze",
+      "ratio": 0.004
+    },
+    {
       "name": "Guest",
       "url": null,
       "tier": "bronze",
@@ -155,6 +162,13 @@
       "tier": "silver",
       "subTier": "Silver I",
       "ratio": 0.0143
+    },
+    {
+      "name": "Andrea D",
+      "url": null,
+      "tier": "bronze",
+      "subTier": "Bronze",
+      "ratio": 0.0057
     },
     {
       "name": "Guest",
