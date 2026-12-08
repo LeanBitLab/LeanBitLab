@@ -113,6 +113,13 @@
       "ratio": 0.01
     },
     {
+      "name": "Raiden",
+      "url": null,
+      "tier": "silver",
+      "subTier": "Silver I",
+      "ratio": 0.01
+    },
+    {
       "name": "Andrea D",
       "url": null,
       "tier": "bronze",
@@ -165,6 +172,13 @@
     },
     {
       "name": "Micha",
+      "url": null,
+      "tier": "silver",
+      "subTier": "Silver I",
+      "ratio": 0.0143
+    },
+    {
+      "name": "Raiden",
       "url": null,
       "tier": "silver",
       "subTier": "Silver I",
