@@ -25,11 +25,11 @@
     <text x="0" y="24" class="label">Total Stars</text>
   </g>
   <g transform="translate(145, 100)">
-    <text x="0" y="0" class="value">265.5k</text>
+    <text x="0" y="0" class="value">268.4k</text>
     <text x="0" y="24" class="label">Total Downloads</text>
   </g>
   <g transform="translate(278, 100)">
-    <text x="0" y="0" class="value">18</text>
+    <text x="0" y="0" class="value">19</text>
     <text x="0" y="24" class="label">Public Repos</text>
   </g>
   <g transform="translate(378, 100)">
