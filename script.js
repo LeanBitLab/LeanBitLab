@@ -9,6 +9,8 @@ const repoMap = {
   'leantype-offline-ai-plugin': 'leantype-offline-ai-plugin',
   'leantype-soundpacks': 'leantype-soundpacks',
   'leantype-language-packs': 'leantype-language-packs',
+  'leantype-swipe-plugin': 'leantype-swipe-plugin',
+  'leantype-dictionaries': 'leantype-dictionaries',
   'leantype-translation-plugin': 'leantype-translation-plugin',
   'leantype-voice-plugin': 'leantype-voice-plugin',
   'leantype-whisper-models': 'leantype-whisper-models',
@@ -86,6 +88,14 @@ const readmeConfig = {
   'leantype-language-packs': {
     url: 'https://raw.githubusercontent.com/LeanBitLab/LeanType-Language-Packs/main/README.md',
     header: "## 📥 Getting a Language Pack"
+  },
+  'leantype-swipe-plugin': {
+    url: 'https://raw.githubusercontent.com/LeanBitLab/LeanType-Swipe-Plugin/main/README.md',
+    header: "## Install"
+  },
+  'leantype-dictionaries': {
+    url: 'https://raw.githubusercontent.com/LeanBitLab/LeanType-Dictionaries/main/README.md',
+    header: "## 📥 Getting a Dictionary"
   },
   'leantype-cjk-plugin': {
     url: 'https://raw.githubusercontent.com/LeanBitLab/LeanType-CJK-Plugin/master/README.md',
@@ -195,6 +205,16 @@ const fallbackFeatures = {
     '<strong>🌐 App UI Translations</strong> - Download your language in the app instead of shipping every translation in the APK.',
     '<strong>📦 Matched To Your Build</strong> - Each pack is built from the exact English-only (lite) release, tagged by version and resource checksum.',
     '<strong>📲 Android 11+</strong> - Loaded at runtime; also importable from a file in the offline flavor.'
+  ],
+  'leantype-swipe-plugin': [
+    '<strong>👆 Swipe Typing</strong> - Open-source engine and a 2 MB model in a separate arm64 APK; the keyboard itself does not grow.',
+    '<strong>🧠 Neural For Four Languages</strong> - English, French, German and Spanish use the neural model; every other language with a dictionary is matched by the shape of the swipe.',
+    '<strong>🔐 Signed Plugin Only</strong> - LeanType 4.4.2 or newer loads it at runtime and only accepts the project release key.'
+  ],
+  'leantype-dictionaries': [
+    '<strong>📚 71 Languages</strong> - Autocorrect, spell checking and next-word suggestions, built from openly licensed word lists and web text.',
+    '<strong>😀 Emoji Dictionary Inside</strong> - Languages with emoji names include an emoji dictionary in the same zip, installed and removed with the pack.',
+    '<strong>✅ Quality Checked</strong> - Every language is measured against real sentences; beta languages are marked as such.'
   ],
   'leantype-cjk-plugin': [
     '<strong>🀄 In-Process CJK Engine</strong> - Real-time Chinese Pinyin input powered by the Google Pinyin C++ engine (libjni_pinyin.so).',
