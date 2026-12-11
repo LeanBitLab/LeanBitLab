@@ -85,6 +85,13 @@
       "ratio": 0.01
     },
     {
+      "name": "Christoph",
+      "url": null,
+      "tier": "silver",
+      "subTier": "Silver I",
+      "ratio": 0.01
+    },
+    {
       "name": "Guest",
       "url": null,
       "tier": "silver",
@@ -169,6 +176,13 @@
       "tier": "silver",
       "subTier": "Silver I",
       "ratio": 0.0286
+    },
+    {
+      "name": "Christoph",
+      "url": null,
+      "tier": "silver",
+      "subTier": "Silver I",
+      "ratio": 0.0143
     },
     {
       "name": "Micha",
