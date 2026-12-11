@@ -13,7 +13,7 @@
     <picture><source media="(prefers-color-scheme: dark)" srcset="./badges/website-dark.svg"><img src="./badges/website-light.svg" alt="Official Website" height="38"></picture>
   </a>
   &nbsp;&nbsp;
-  <a href="#support">
+  <a href="#user-content-support">
     <picture><source media="(prefers-color-scheme: dark)" srcset="./badges/sponsor-us-dark.svg"><img src="./badges/sponsor-us-light.svg" alt="Sponsor Us" height="38"></picture>
   </a>
 </p>
@@ -27,7 +27,7 @@
   <a href="#-android-apps">Apps</a> &nbsp;&middot;&nbsp;
   <a href="#-leantype-plugins">Plugins</a> &nbsp;&middot;&nbsp;
   <a href="#-other-projects">Other</a> &nbsp;&middot;&nbsp;
-  <a href="#support">Support</a> &nbsp;&middot;&nbsp;
+  <a href="#user-content-support">Support</a> &nbsp;&middot;&nbsp;
   <a href="#-get-in-touch">Community</a>
 </p>
 
