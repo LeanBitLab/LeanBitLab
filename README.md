@@ -296,7 +296,8 @@ Thank you to our amazing sponsors!
   <strong><a href="https://github.com/kris3p">kris3p</a></strong> &nbsp;&bull;&nbsp;
   <strong><a href="https://github.com/rupo49">rupo49</a></strong> &nbsp;&bull;&nbsp;
   <strong><a href="https://github.com/ZT-ke">ZT-ke</a></strong> &nbsp;&bull;&nbsp;
-  <strong><a href="https://github.com/repoapks">repoapks</a></strong>
+  <strong><a href="https://github.com/repoapks">repoapks</a></strong> &nbsp;&bull;&nbsp;
+  <strong>n****k</strong>
 </p>
 <!-- SPONSORS_LIST:END -->
 
