@@ -152,6 +152,13 @@ Optional add-ons that keep the LeanType core lean. Install only the ones you nee
       </td>
     </tr>
     <tr>
+      <td><b><a href="https://github.com/LeanBitLab/LeanType-Swipe-Plugin">👆 Swipe Plugin</a></b></td>
+      <td>Open-source swipe typing for LeanType as a separate arm64 APK: native engine and a 2 MB model, neural for English, French, German and Spanish</td>
+      <td>
+        <a href="https://github.com/LeanBitLab/LeanType-Swipe-Plugin/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./badges/leantype-swipe-plugin-dark.svg"><img src="./badges/leantype-swipe-plugin-light.svg" alt="LeanType-Swipe-Plugin stats"></picture></a>
+      </td>
+    </tr>
+    <tr>
       <td><b><a href="https://github.com/LeanBitLab/LeanType-CJK-Plugin">🀄 CJK Plugin</a></b></td>
       <td>Standalone Chinese (Pinyin) and Japanese (romaji to kana to kanji) input companion plugin for LeanType, fully offline</td>
       <td>
@@ -166,6 +173,13 @@ Optional add-ons that keep the LeanType core lean. Install only the ones you nee
       </td>
     </tr>
     <tr>
+      <td><b><a href="https://github.com/LeanBitLab/LeanType-Dictionaries">📚 Dictionaries</a></b></td>
+      <td>Autocorrect and next-word dictionaries for 73 languages, built from open word lists, with emoji suggestions where the language has emoji names</td>
+      <td>
+        <a href="https://github.com/LeanBitLab/LeanType-Dictionaries/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./badges/leantype-dictionaries-dark.svg"><img src="./badges/leantype-dictionaries-light.svg" alt="LeanType-Dictionaries stats"></picture></a>
+      </td>
+    </tr>
+    <tr>
       <td><b><a href="https://github.com/LeanBitLab/LeanType-SoundPacks">🔊 Sound Packs</a></b></td>
       <td>Curated low-latency keyboard sound packs and a custom pack creator guide for LeanType</td>
       <td>
@@ -177,20 +191,6 @@ Optional add-ons that keep the LeanType core lean. Install only the ones you nee
       <td>Downloadable UI translations for the English-only (lite) LeanType builds (Android 11+)</td>
       <td>
         <a href="https://github.com/LeanBitLab/LeanType-Language-Packs/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./badges/leantype-language-packs-dark.svg"><img src="./badges/leantype-language-packs-light.svg" alt="LeanType-Language-Packs stats"></picture></a>
-      </td>
-    </tr>
-    <tr>
-      <td><b><a href="https://github.com/LeanBitLab/LeanType-Swipe-Plugin">👆 Swipe Plugin</a></b></td>
-      <td>Open-source swipe typing for LeanType as a separate arm64 APK: native engine and a 2 MB model, neural for English, French, German and Spanish</td>
-      <td>
-        <a href="https://github.com/LeanBitLab/LeanType-Swipe-Plugin/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./badges/leantype-swipe-plugin-dark.svg"><img src="./badges/leantype-swipe-plugin-light.svg" alt="LeanType-Swipe-Plugin stats"></picture></a>
-      </td>
-    </tr>
-    <tr>
-      <td><b><a href="https://github.com/LeanBitLab/LeanType-Dictionaries">📚 Dictionaries</a></b></td>
-      <td>Autocorrect and next-word dictionaries for 71 languages, built from open word lists, with emoji suggestions where the language has emoji names</td>
-      <td>
-        <a href="https://github.com/LeanBitLab/LeanType-Dictionaries/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./badges/leantype-dictionaries-dark.svg"><img src="./badges/leantype-dictionaries-light.svg" alt="LeanType-Dictionaries stats"></picture></a>
       </td>
     </tr>
   </tbody>
