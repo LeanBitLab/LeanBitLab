@@ -167,13 +167,6 @@
       "name": "Guest",
       "url": null,
       "tier": "silver",
-      "subTier": "Silver II",
-      "ratio": 0.0643
-    },
-    {
-      "name": "Guest",
-      "url": null,
-      "tier": "silver",
       "subTier": "Silver I",
       "ratio": 0.0286
     },
