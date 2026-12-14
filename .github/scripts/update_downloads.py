@@ -1,4 +1,5 @@
 import os
+from collections import Counter
 import sys
 import re
 import json
@@ -398,6 +399,11 @@ def update_sponsors_section(content: str, user_data: dict) -> tuple[str, bool]:
 
     seen = set()
     formatted_items = []
+    # a masked entry cannot be matched by login, so count how many of each mask the private sponsors need
+    private_masks = Counter(mask_private_name(n["sponsorEntity"]["login"]) for n in all_nodes
+                            if n.get("sponsorEntity") and n["sponsorEntity"].get("login")
+                            and n["sponsorEntity"]["login"].lower() not in pub_logins)
+    listed_masks = Counter()
 
     # Parse existing items to preserve their exact order and any manual entries
     if existing_html:
@@ -414,8 +420,11 @@ def update_sponsors_section(content: str, user_data: dict) -> tuple[str, bool]:
             elif plain_text:
                 pt = plain_text.strip()
                 if '*' in pt or pt.lower().startswith('qu'):
-                    seen.add('quiet-tangent')
-                    formatted_items.append(f'<strong>{mask_private_name(pt)}</strong>')
+                    mask = mask_private_name(pt)
+                    # one is kept even without a match, for sponsors added by hand
+                    if listed_masks[mask] < max(1, private_masks[mask]):
+                        listed_masks[mask] += 1
+                        formatted_items.append(f'<strong>{mask}</strong>')
                 else:
                     seen.add(pt.lower())
                     formatted_items.append(f'<strong>{pt}</strong>')
@@ -431,11 +440,15 @@ def update_sponsors_section(content: str, user_data: dict) -> tuple[str, bool]:
         if login_lower in seen:
             continue
         seen.add(login_lower)
-        new_sponsors_added += 1
         if login_lower in pub_logins:
             formatted_items.append(f'<strong><a href="https://github.com/{login}">{login}</a></strong>')
         else:
-            formatted_items.append(f'<strong>{mask_private_name(login)}</strong>')
+            mask = mask_private_name(login)
+            if listed_masks[mask] > 0:  # already listed under this mask
+                listed_masks[mask] -= 1
+                continue
+            formatted_items.append(f'<strong>{mask}</strong>')
+        new_sponsors_added += 1
 
     if not formatted_items:
         return content, False
