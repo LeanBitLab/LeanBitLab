@@ -780,12 +780,12 @@ function renderSponsors(view, containerId = 'sponsors-bubbles', source = (typeof
   // When there are many supporters the pill grows taller (both pills together when side by side),
   // and as a last resort the bubbles shrink, so every supporter always stays inside the container.
   const baseHeight = isMobile ? 230 : 300;
-  const lists = [data];
+  const lists = [source.allTime, source.thisMonth];
   if (sideBySide) {
     const other = source === sponsorData ? openCollectiveData : (typeof sponsorData === 'undefined' ? null : sponsorData);
-    if (other && other[view] && other[view].length) lists.push(other[view]);
+    if (other) lists.push(other.allTime, other.thisMonth);
   }
-  const pillHeight = Math.max(...lists.map(list => fitSponsorHeight(list, pillWidth, baseHeight, isMobile)));
+  const pillHeight = Math.max(...lists.filter(Boolean).map(list => fitSponsorHeight(list, pillWidth, baseHeight, isMobile)));
   const pillR = pillHeight / 2;
 
   container.style.width = pillWidth + 'px';
@@ -1018,9 +1018,29 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.classList.add('active');
       renderSponsors(btn.getAttribute('data-view'));
       renderOpenCollective(btn.getAttribute('data-view'));
+      const groups = document.querySelector('.sponsors-groups');
+      if (groups) groups.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 400, easing: 'ease-out' });
     });
   });
-  
+
+  // Many visitors never notice the "This Month" tab: 3 seconds after the section is in view, switch to it once
+  let sponsorViewTouched = false;
+  toggleBtns.forEach(btn => btn.addEventListener('click', e => { if (e.isTrusted) sponsorViewTouched = true; }));
+  const monthBtn = document.querySelector('.sponsor-toggle-btn[data-view="thisMonth"]');
+  const sponsorsSection = document.getElementById('sponsors');
+  if (monthBtn && sponsorsSection && 'IntersectionObserver' in window) {
+    let timer;
+    const io = new IntersectionObserver(([entry]) => {
+      clearTimeout(timer);
+      if (!entry.isIntersecting) return;
+      timer = setTimeout(() => {
+        if (!sponsorViewTouched) monthBtn.click();
+        io.disconnect();
+      }, 3000);
+    }, { threshold: 0.4 });
+    io.observe(sponsorsSection);
+  }
+
   // Set up tab button listeners
   const tabButtons = document.querySelectorAll('.tab-btn');
   tabButtons.forEach(btn => {
