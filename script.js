@@ -16,7 +16,8 @@ const repoMap = {
   'leantype-whisper-models': 'leantype-whisper-models',
   'ltvlauncher': 'ltvlauncher',
   'lwidget': 'lwidget',
-  'rdtube': 'rdtube'
+  'rdtube': 'rdtube',
+  'leanfiles': 'leanfiles'
 };
 
 // Database mapping of repositories to their screenshot files and raw URL paths
@@ -40,6 +41,10 @@ const repoScreenshots = {
   'rdtube': {
     baseUrl: 'https://raw.githubusercontent.com/LeanBitLab/RdTube/main/docs/images/',
     files: ['R1.png', 'R2.png', 'R3.png', 'R4.png', 'R5.png']
+  },
+  'leanfiles': {
+    baseUrl: 'https://raw.githubusercontent.com/LeanBitLab/LeanFiles/main/docs2/images/',
+    files: ['home.png', 'side-panel.png', 'file-list.png', 'dual-panel.png', 'video-player.png', 'analyzer.png']
   }
 };
 
@@ -112,11 +117,23 @@ const readmeConfig = {
   'rdtube': {
     url: 'https://raw.githubusercontent.com/LeanBitLab/RdTube/main/README.md',
     header: "## Features"
+  },
+  // Its Features section is a table, which extractFeatures cannot read
+  'leanfiles': {
+    url: 'https://raw.githubusercontent.com/LeanBitLab/LeanFiles/main/README.md',
+    header: "## Why LeanFiles"
   }
 };
 
 // Static features backup database to serve as fallbacks in case of rate limits or offline state
 const fallbackFeatures = {
+  'leanfiles': [
+    '<strong>Native Zig core</strong> - Listing, copying, search and archives run off the UI thread.',
+    '<strong>Ultra-lightweight</strong> - Under 1.8 MB for arm64-v8a.',
+    '<strong>Strictly offline</strong> - No internet permission, analytics or trackers.',
+    '<strong>Everything built in</strong> - Viewers, archive tools, storage analyzer and grep.',
+    '<strong>Safe by default</strong> - Deletes go to a trash you can undo.'
+  ],
   'leantype': [
     '<strong>🤖 Multi-Provider AI</strong> - Proofread using Gemini, Groq, or OpenAI-compatible providers.',
     '<strong>🛡️ Offline AI (GGUF)</strong> - On-device proofreading and translation with local GGUF models (Offline build with the Offline AI plugin).',

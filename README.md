@@ -91,6 +91,13 @@ Open-source Android and Linux software that respects your device and your data.
         <a href="https://github.com/LeanBitLab/RdTube/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./badges/rdtube-dark.svg"><img src="./badges/rdtube-light.svg" alt="RdTube stats"></picture></a>
       </td>
     </tr>
+    <tr>
+      <td><b><a href="https://github.com/LeanBitLab/LeanFiles">📁 LeanFiles</a></b></td>
+      <td>Offline file manager under 1.8 MB with dual pane, archives, built-in viewers and a storage analyzer</td>
+      <td>
+        <a href="https://github.com/LeanBitLab/LeanFiles/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./badges/leanfiles-dark.svg"><img src="./badges/leanfiles-light.svg" alt="LeanFiles stats"></picture></a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
