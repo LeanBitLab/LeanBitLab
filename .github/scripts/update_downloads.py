@@ -1,3 +1,4 @@
+import html
 import os
 from collections import Counter
 import sys
@@ -285,9 +286,24 @@ def get_opencollective_backers(slug: str):
     return all_time, this_month
 
 
-def update_opencollective_json(path: str) -> bool:
+def update_oc_readme(content: str, all_time: list) -> tuple[str, bool]:
+    """Fills the Open Collective list in README.md (between OC_LIST markers); guests are only counted."""
+    named = [b for b in all_time if b["name"] != "Guest"]
+    guests = len(all_time) - len(named)
+    items = [f'<strong><a href="{b["url"]}">{html.escape(b["name"])}</a></strong>' if b["url"]
+             else f'<strong>{html.escape(b["name"])}</strong>' for b in named]
+    if guests:
+        items.append(f'<strong>+ {guests} guest{"s" if guests != 1 else ""}</strong>')
+    if not items:
+        return content, False
+    block = '<p align="center">\n  ' + " &nbsp;&bull;&nbsp;\n  ".join(items) + "\n</p>"
+    new = re.sub(r'(<!-- OC_LIST:START -->).*?(<!-- OC_LIST:END -->)',
+                 lambda m: f"{m.group(1)}\n{block}\n{m.group(2)}", content, flags=re.DOTALL)
+    return new, new != content
+
+
+def update_opencollective_json(path: str, result=None) -> bool:
     """Writes opencollective-data.json only when its content changed (no timestamp, so no daily noise)."""
-    result = get_opencollective_backers(OC_SLUG)
     if result is None:
         return False
     text = json.dumps({"allTime": result[0], "thisMonth": result[1]}, indent=2, ensure_ascii=False) + "\n"
@@ -926,7 +942,11 @@ def main():
     oc_path = OC_JSON_PATH
     if not os.path.exists(oc_path) and os.path.exists("../../" + OC_JSON_PATH):
         oc_path = "../../" + OC_JSON_PATH
-    update_opencollective_json(oc_path)
+    oc_result = get_opencollective_backers(OC_SLUG)
+    update_opencollective_json(oc_path, oc_result)
+    if oc_result:
+        content, oc_readme_updated = update_oc_readme(content, oc_result[0])
+        readme_sponsors_updated = readme_sponsors_updated or oc_readme_updated
 
     if readme_sponsors_updated:
         with open(readme_path, "w", encoding="utf-8") as f:

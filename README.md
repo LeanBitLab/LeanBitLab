@@ -301,6 +301,30 @@ Thank you to our amazing sponsors!
 </p>
 <!-- SPONSORS_LIST:END -->
 
+### 💙 Open Collective
+
+Thank you to our Open Collective backers!
+
+<!-- OC_LIST:START -->
+<p align="center">
+  <strong>Georg Engelmann</strong> &nbsp;&bull;&nbsp;
+  <strong>Zoki</strong> &nbsp;&bull;&nbsp;
+  <strong>Christian</strong> &nbsp;&bull;&nbsp;
+  <strong><a href="https://opencollective.com/danmichaelo">Dan Michael Heggø</a></strong> &nbsp;&bull;&nbsp;
+  <strong>Andrea</strong> &nbsp;&bull;&nbsp;
+  <strong>Andrew John Young</strong> &nbsp;&bull;&nbsp;
+  <strong><a href="https://opencollective.com/ben-collins-7dc48aa8">Ben Collins</a></strong> &nbsp;&bull;&nbsp;
+  <strong>Christoph</strong> &nbsp;&bull;&nbsp;
+  <strong><a href="https://opencollective.com/john-a4ec42ce">John</a></strong> &nbsp;&bull;&nbsp;
+  <strong>Micha</strong> &nbsp;&bull;&nbsp;
+  <strong>Raiden</strong> &nbsp;&bull;&nbsp;
+  <strong>Andrea D</strong> &nbsp;&bull;&nbsp;
+  <strong>James</strong> &nbsp;&bull;&nbsp;
+  <strong>Steven</strong> &nbsp;&bull;&nbsp;
+  <strong>+ 9 guests</strong>
+</p>
+<!-- OC_LIST:END -->
+
 ---
 
 ## 📫 Get In Touch
