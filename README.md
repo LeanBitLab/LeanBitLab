@@ -265,6 +265,8 @@ Optional add-ons that keep the LeanType core lean. Install only the ones you nee
 
 Because our apps are 100% free with no paywalls, premium tiers, or ads, your support is what helps us maintain our current projects and develop new bloat-free experiences.
 
+**Goal: 25 monthly sponsors.** [$5 a month](https://github.com/sponsors/LeanBitLab?frequency=recurring) keeps our apps free, without ads or tracking.
+
 <p>
   <a href="https://github.com/sponsors/LeanBitLab"><img src="./badges/sponsor-github.svg" alt="GitHub Sponsors"></a>
   &nbsp;
