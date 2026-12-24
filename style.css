@@ -771,7 +771,7 @@ nav {
   width: 95%;
   max-width: 1200px;
   height: 90%;
-  background: url('./banner.png') no-repeat center center;
+  background: url('./banner.webp') no-repeat center center;
   background-size: contain;
   opacity: var(--hero-watermark-opacity);
   filter: var(--hero-watermark-filter);
