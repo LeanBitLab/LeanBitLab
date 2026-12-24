@@ -78,6 +78,13 @@ Open-source Android and Linux software that respects your device and your data.
       </td>
     </tr>
     <tr>
+      <td><b><a href="https://github.com/LeanBitLab/L2TvLauncher">🚀 L2TvLauncher</a></b></td>
+      <td>LTvLauncher rebuilt fully in Kotlin: about 500 KB, faster, lighter on memory, with built-in updates</td>
+      <td>
+        <a href="https://github.com/LeanBitLab/L2TvLauncher/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./badges/l2tvlauncher-dark.svg"><img src="./badges/l2tvlauncher-light.svg" alt="L2TvLauncher stats"></picture></a>
+      </td>
+    </tr>
+    <tr>
       <td><b><a href="https://github.com/LeanBitLab/Lwidget">📊 Lwidget</a></b></td>
       <td>Offline Material You widget for system stats, steps, calendar, tasks and weather, with no network permission</td>
       <td>
