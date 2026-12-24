@@ -15,6 +15,7 @@ const repoMap = {
   'leantype-voice-plugin': 'leantype-voice-plugin',
   'leantype-whisper-models': 'leantype-whisper-models',
   'ltvlauncher': 'ltvlauncher',
+  'l2tvlauncher': 'l2tvlauncher',
   'lwidget': 'lwidget',
   'rdtube': 'rdtube',
   'leanfiles': 'leanfiles'
@@ -29,6 +30,10 @@ const repoScreenshots = {
   'ltvlauncher': {
     baseUrl: 'https://raw.githubusercontent.com/leanbitlab-org/LtvLauncher/master/docs/images/',
     files: ['screenshot_1.png', 'screenshot_2.png', 'screenshot_3.png', 'screenshot_4.png']
+  },
+  'l2tvlauncher': {
+    baseUrl: 'https://raw.githubusercontent.com/LeanBitLab/L2TvLauncher/master/docs2/images/',
+    files: ['screenshot_1.webp', 'screenshot_2.webp', 'screenshot_3.webp', 'screenshot_4.webp', 'screenshot_5.webp', 'screenshot_6.webp']
   },
   'lwidget': {
     baseUrl: 'https://raw.githubusercontent.com/LeanBitLab/Lwidget/main/docs/images/',
@@ -118,7 +123,11 @@ const readmeConfig = {
     url: 'https://raw.githubusercontent.com/LeanBitLab/RdTube/main/README.md',
     header: "## Features"
   },
-  // Its Features section is a table, which extractFeatures cannot read
+  // The Features sections of the next two are tables, which extractFeatures cannot read
+  'l2tvlauncher': {
+    url: 'https://raw.githubusercontent.com/LeanBitLab/L2TvLauncher/master/README.md',
+    header: "## Why L2TvLauncher"
+  },
   'leanfiles': {
     url: 'https://raw.githubusercontent.com/LeanBitLab/LeanFiles/main/README.md',
     header: "## Why LeanFiles"
@@ -127,6 +136,14 @@ const readmeConfig = {
 
 // Static features backup database to serve as fallbacks in case of rate limits or offline state
 const fallbackFeatures = {
+  'l2tvlauncher': [
+    '<strong>Ultra lightweight</strong> - A 0.5 MB download, written fully in Kotlin.',
+    '<strong>Private and ad-free</strong> - No analytics, tracking or ads.',
+    '<strong>Continue Watching</strong> - Resume shows and films, with their posters, on the home screen.',
+    '<strong>Your layout and look</strong> - Rows, grids and categories, or a large clock, in 6 themes.',
+    '<strong>Built-in updates</strong> - Check, download and install from the settings.',
+    '<strong>Easy move from LTvLauncher</strong> - Installs beside it and restores its backup file.'
+  ],
   'leanfiles': [
     '<strong>Native Zig core</strong> - Listing, copying, search and archives run off the UI thread.',
     '<strong>Ultra-lightweight</strong> - Under 1.8 MB for arm64-v8a.',
