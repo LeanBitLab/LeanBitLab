@@ -47,7 +47,7 @@ Open-source Android and Linux software that respects your device and your data.
 <br/>
 
 <p align="center">
-  <img src="./banner.png" alt="LeanType, LtvLauncher, Lwidget and RdTube" width="100%">
+  <img src="./banner.webp" alt="LeanType, Lwidget, L2TvLauncher, LTvLauncher, RdTube and LeanFiles" width="100%">
 </p>
 
 ---
