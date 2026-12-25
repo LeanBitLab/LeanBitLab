@@ -188,7 +188,7 @@ Optional add-ons that keep the LeanType core lean. Install only the ones you nee
     </tr>
     <tr>
       <td><b><a href="https://github.com/LeanBitLab/LeanType-Dictionaries">📚 Dictionaries</a></b></td>
-      <td>Autocorrect and next-word dictionaries for 73 languages, built from open word lists, with emoji suggestions where the language has emoji names</td>
+      <td>Autocorrect and next-word dictionaries for 80 languages, built from open word lists, with emoji suggestions where the language has emoji names</td>
       <td>
         <a href="https://github.com/LeanBitLab/LeanType-Dictionaries/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./badges/leantype-dictionaries-dark.svg"><img src="./badges/leantype-dictionaries-light.svg" alt="LeanType-Dictionaries stats"></picture></a>
       </td>
