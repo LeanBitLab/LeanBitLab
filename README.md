@@ -338,7 +338,7 @@ Thank you to our Open Collective backers!
   <strong>Andrea D</strong> &nbsp;&bull;&nbsp;
   <strong>James</strong> &nbsp;&bull;&nbsp;
   <strong>Steven</strong> &nbsp;&bull;&nbsp;
-  <strong>+ 9 guests</strong>
+  <strong>+ 10 guests</strong>
 </p>
 <!-- OC_LIST:END -->
 
