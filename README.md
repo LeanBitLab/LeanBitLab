@@ -314,7 +314,8 @@ Thank you to our amazing sponsors!
   <strong><a href="https://github.com/ZT-ke">ZT-ke</a></strong> &nbsp;&bull;&nbsp;
   <strong><a href="https://github.com/repoapks">repoapks</a></strong> &nbsp;&bull;&nbsp;
   <strong>n****k</strong> &nbsp;&bull;&nbsp;
-  <strong>v****y</strong>
+  <strong>v****y</strong> &nbsp;&bull;&nbsp;
+  <strong><a href="https://github.com/RayBB">RayBB</a></strong>
 </p>
 <!-- SPONSORS_LIST:END -->
 
